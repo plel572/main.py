@@ -1,0 +1,1948 @@
+2026-03-14 16:21:27,177 - aiogram.event - INFO - Update id=287526245 is handled. Duration 1925 ms by bot id=7994964950
+2026-03-14 16:23:15,221 - aiogram.event - INFO - Update id=287526246 is handled. Duration 9058 ms by bot id=7994964950
+2026-03-14 16:24:35,094 - aiogram.event - INFO - Update id=287526247 is handled. Duration 3672 ms by bot id=7994964950
+2026-03-14 16:37:13,664 - aiogram.event - INFO - Update id=287526248 is handled. Duration 2608 ms by bot id=7994964950
+2026-03-14 16:54:03,008 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-14 16:54:03,009 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-14 16:54:32,273 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 7994964950)
+2026-03-14 17:02:48,939 - aiogram.event - INFO - Update id=287526249 is handled. Duration 4503 ms by bot id=7994964950
+2026-03-14 17:02:58,976 - aiogram.event - INFO - Update id=287526250 is handled. Duration 2007 ms by bot id=7994964950
+2026-03-14 17:26:40,130 - aiogram.event - INFO - Update id=287526251 is handled. Duration 3496 ms by bot id=7994964950
+2026-03-14 18:05:13,994 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-14 18:05:13,997 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-14 18:05:15,007 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Name or service not known]
+2026-03-14 18:05:15,008 - aiogram.dispatcher - WARNING - Sleep for 1.273786 seconds and try again... (tryings = 1, bot id = 7994964950)
+2026-03-14 18:05:16,288 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Name or service not known]
+2026-03-14 18:05:16,289 - aiogram.dispatcher - WARNING - Sleep for 1.760086 seconds and try again... (tryings = 2, bot id = 7994964950)
+2026-03-14 18:05:18,058 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Name or service not known]
+2026-03-14 18:05:18,060 - aiogram.dispatcher - WARNING - Sleep for 2.147201 seconds and try again... (tryings = 3, bot id = 7994964950)
+2026-03-14 18:05:20,215 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Name or service not known]
+2026-03-14 18:05:20,216 - aiogram.dispatcher - WARNING - Sleep for 2.750660 seconds and try again... (tryings = 4, bot id = 7994964950)
+2026-03-14 18:05:22,976 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Name or service not known]
+2026-03-14 18:05:22,976 - aiogram.dispatcher - WARNING - Sleep for 3.561005 seconds and try again... (tryings = 5, bot id = 7994964950)
+2026-03-14 18:05:26,549 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Name or service not known]
+2026-03-14 18:05:26,549 - aiogram.dispatcher - WARNING - Sleep for 4.763065 seconds and try again... (tryings = 6, bot id = 7994964950)
+2026-03-14 18:05:31,325 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Name or service not known]
+2026-03-14 18:05:31,326 - aiogram.dispatcher - WARNING - Sleep for 4.890756 seconds and try again... (tryings = 7, bot id = 7994964950)
+2026-03-14 18:05:36,226 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Name or service not known]
+2026-03-14 18:05:36,226 - aiogram.dispatcher - WARNING - Sleep for 5.002061 seconds and try again... (tryings = 8, bot id = 7994964950)
+2026-03-14 18:05:41,240 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Name or service not known]
+2026-03-14 18:05:41,240 - aiogram.dispatcher - WARNING - Sleep for 5.198783 seconds and try again... (tryings = 9, bot id = 7994964950)
+2026-03-14 18:06:21,846 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-03-14 18:06:21,847 - aiogram.dispatcher - WARNING - Sleep for 4.872715 seconds and try again... (tryings = 10, bot id = 7994964950)
+2026-03-14 18:06:39,059 - aiogram.dispatcher - INFO - Connection established (tryings = 11, bot id = 7994964950)
+2026-03-14 18:39:21,005 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-14 18:39:21,006 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-14 18:39:35,501 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 7994964950)
+2026-03-14 18:39:47,733 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-14 18:39:47,739 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-14 18:40:00,384 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 7994964950)
+2026-03-14 19:24:36,994 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-14 19:24:36,995 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-14 19:24:50,797 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 7994964950)
+2026-03-14 19:26:23,009 - aiogram.event - INFO - Update id=287526252 is handled. Duration 3172 ms by bot id=7994964950
+2026-03-14 19:27:01,555 - aiogram.event - INFO - Update id=287526253 is handled. Duration 3389 ms by bot id=7994964950
+2026-03-14 19:27:34,671 - aiogram.event - INFO - Update id=287526254 is handled. Duration 2686 ms by bot id=7994964950
+2026-03-14 19:34:10,952 - aiogram.event - INFO - Update id=287526255 is handled. Duration 4161 ms by bot id=7994964950
+2026-03-14 19:34:22,259 - aiogram.event - INFO - Update id=287526256 is handled. Duration 9985 ms by bot id=7994964950
+2026-03-14 19:34:40,971 - aiogram.event - INFO - Update id=287526257 is handled. Duration 4018 ms by bot id=7994964950
+2026-03-14 19:39:03,197 - aiogram.event - INFO - Update id=287526258 is handled. Duration 9288 ms by bot id=7994964950
+2026-03-14 19:39:12,767 - aiogram.event - INFO - Update id=287526259 is handled. Duration 424 ms by bot id=7994964950
+2026-03-14 19:39:22,888 - aiogram.event - INFO - Update id=287526260 is handled. Duration 1228 ms by bot id=7994964950
+2026-03-14 19:39:29,749 - aiogram.event - INFO - Update id=287526261 is handled. Duration 613 ms by bot id=7994964950
+2026-03-14 19:44:17,038 - aiogram.dispatcher - INFO - Polling stopped for bot @Shifrofka_soobsheniiBot id=7994964950 - '🟢 Шифровка и расшифровка сообщений.'
+2026-03-14 19:44:17,039 - aiogram.dispatcher - INFO - Polling stopped
+2026-03-14 19:44:17,042 - __main__ - INFO - Бот остановлен, статус обновлён на offline
+2026-03-14 21:43:43,318 - __main__ - INFO - Бот запущен и готов к работе
+2026-03-14 21:43:43,319 - aiogram.dispatcher - INFO - Start polling
+2026-03-14 21:43:44,388 - aiogram.dispatcher - INFO - Run polling for bot @Shifrofka_soobsheniiBot id=7994964950 - '🔴 Шифровка и расшифровка сообщений.'
+2026-03-14 21:47:10,563 - aiogram.event - INFO - Update id=287526262 is handled. Duration 4198 ms by bot id=7994964950
+2026-03-14 21:47:19,577 - aiogram.event - INFO - Update id=287526263 is handled. Duration 413 ms by bot id=7994964950
+2026-03-14 22:23:34,959 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2026-03-14 22:23:34,960 - aiogram.dispatcher - INFO - Polling stopped for bot @Shifrofka_soobsheniiBot id=7994964950 - '🔴 Шифровка и расшифровка сообщений.'
+2026-03-14 22:23:34,961 - aiogram.dispatcher - INFO - Polling stopped
+2026-03-14 22:23:34,963 - __main__ - INFO - Бот остановлен, статус обновлён на offline
+2026-03-14 22:24:03,845 - __main__ - INFO - Бот запущен и готов к работе
+2026-03-14 22:24:03,846 - aiogram.dispatcher - INFO - Start polling
+2026-03-14 22:24:04,055 - __main__ - INFO - Рассылка уведомления о запуске завершена: отправлено 1, ошибок 0
+2026-03-14 22:24:08,109 - aiogram.dispatcher - INFO - Run polling for bot @Shifrofka_soobsheniiBot id=7994964950 - '🟢 Шифровка и расшифровка сообщений.'
+2026-03-14 22:25:24,297 - aiogram.event - INFO - Update id=287526264 is handled. Duration 18024 ms by bot id=7994964950
+2026-03-14 22:25:36,105 - aiogram.event - INFO - Update id=287526265 is not handled. Duration 0 ms by bot id=7994964950
+2026-03-14 22:25:36,105 - aiogram.event - ERROR - Cause exception while process update id=287526265 by bot id=7994964950
+AttributeError: module 'datetime' has no attribute 'now'
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 323, in cmd_start
+    greeting = get_time_greeting(name)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 276, in get_time_greeting
+    hour = datetime.now().hour
+           ^^^^^^^^^^^^
+AttributeError: module 'datetime' has no attribute 'now'
+2026-03-14 22:26:29,706 - aiogram.event - INFO - Update id=287526266 is not handled. Duration 1 ms by bot id=7994964950
+2026-03-14 22:26:29,706 - aiogram.event - ERROR - Cause exception while process update id=287526266 by bot id=7994964950
+AttributeError: module 'datetime' has no attribute 'now'
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 323, in cmd_start
+    greeting = get_time_greeting(name)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 276, in get_time_greeting
+    hour = datetime.now().hour
+           ^^^^^^^^^^^^
+AttributeError: module 'datetime' has no attribute 'now'
+2026-03-14 22:28:40,199 - aiogram.event - INFO - Update id=287526267 is handled. Duration 3446 ms by bot id=7994964950
+2026-03-14 22:28:57,347 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2026-03-14 22:28:57,348 - aiogram.dispatcher - INFO - Polling stopped for bot @Shifrofka_soobsheniiBot id=7994964950 - '🟢 Шифровка и расшифровка сообщений.'
+2026-03-14 22:28:57,349 - aiogram.dispatcher - INFO - Polling stopped
+2026-03-14 22:28:57,351 - __main__ - INFO - Бот остановлен, статус обновлён на offline
+2026-03-14 22:29:28,454 - __main__ - INFO - Бот запущен и готов к работе
+2026-03-14 22:29:28,454 - aiogram.dispatcher - INFO - Start polling
+2026-03-14 22:29:29,199 - __main__ - INFO - Рассылка уведомления о запуске завершена: отправлено 1, ошибок 0
+2026-03-14 22:29:32,658 - aiogram.dispatcher - INFO - Run polling for bot @Shifrofka_soobsheniiBot id=7994964950 - '🟢 Шифровка и расшифровка сообщений.'
+2026-03-14 22:29:54,006 - aiogram.event - INFO - Update id=287526268 is handled. Duration 3246 ms by bot id=7994964950
+2026-03-14 22:30:26,611 - aiogram.event - INFO - Update id=287526269 is not handled. Duration 1 ms by bot id=7994964950
+2026-03-14 22:30:26,613 - aiogram.event - ERROR - Cause exception while process update id=287526269 by bot id=7994964950
+AttributeError: module 'datetime' has no attribute 'now'
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 323, in cmd_start
+    greeting = get_time_greeting(name)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 259, in get_time_greeting
+    hour = datetime.now().hour
+           ^^^^^^^^^^^^
+AttributeError: module 'datetime' has no attribute 'now'
+2026-03-14 22:34:35,658 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2026-03-14 22:34:35,660 - aiogram.dispatcher - INFO - Polling stopped for bot @Shifrofka_soobsheniiBot id=7994964950 - '🟢 Шифровка и расшифровка сообщений.'
+2026-03-14 22:34:35,661 - aiogram.dispatcher - INFO - Polling stopped
+2026-03-14 22:34:35,663 - __main__ - INFO - Бот остановлен, статус обновлён на offline
+2026-03-14 22:34:48,797 - __main__ - INFO - Бот запущен и готов к работе
+2026-03-14 22:34:48,797 - aiogram.dispatcher - INFO - Start polling
+2026-03-14 22:34:48,799 - __main__ - ERROR - Ошибка в auto_shutdown_checker: type object 'datetime.datetime' has no attribute 'datetime'
+2026-03-14 22:34:49,174 - __main__ - INFO - Рассылка уведомления о запуске завершена: отправлено 1, ошибок 0
+2026-03-14 22:34:50,415 - aiogram.dispatcher - INFO - Run polling for bot @Shifrofka_soobsheniiBot id=7994964950 - '🟢 Шифровка и расшифровка сообщений.'
+2026-03-14 22:34:59,196 - aiogram.event - INFO - Update id=287526270 is handled. Duration 576 ms by bot id=7994964950
+2026-03-14 22:35:48,802 - __main__ - ERROR - Ошибка в auto_shutdown_checker: type object 'datetime.datetime' has no attribute 'datetime'
+2026-03-14 22:36:14,915 - aiogram.event - INFO - Update id=287526271 is not handled. Duration 60874 ms by bot id=7994964950
+2026-03-14 22:36:14,916 - aiogram.event - ERROR - Cause exception while process update id=287526271 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 391, in instruction
+    await message.answer_photo(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-14 22:36:48,806 - __main__ - ERROR - Ошибка в auto_shutdown_checker: type object 'datetime.datetime' has no attribute 'datetime'
+2026-03-14 22:37:48,808 - __main__ - ERROR - Ошибка в auto_shutdown_checker: type object 'datetime.datetime' has no attribute 'datetime'
+2026-03-14 22:38:14,333 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2026-03-14 22:38:14,334 - aiogram.dispatcher - INFO - Polling stopped for bot @Shifrofka_soobsheniiBot id=7994964950 - '🟢 Шифровка и расшифровка сообщений.'
+2026-03-14 22:38:14,335 - aiogram.dispatcher - INFO - Polling stopped
+2026-03-14 22:38:14,336 - __main__ - INFO - Бот остановлен, статус обновлён на offline
+2026-03-14 22:38:22,069 - __main__ - INFO - Бот запущен и готов к работе
+2026-03-14 22:38:22,070 - aiogram.dispatcher - INFO - Start polling
+2026-03-14 22:38:22,806 - __main__ - INFO - Рассылка уведомления о запуске завершена: отправлено 1, ошибок 0
+2026-03-14 22:38:25,526 - aiogram.dispatcher - INFO - Run polling for bot @Shifrofka_soobsheniiBot id=7994964950 - '🟢 Шифровка и расшифровка сообщений.'
+2026-03-14 22:40:43,204 - aiogram.event - INFO - Update id=287526272 is handled. Duration 4092 ms by bot id=7994964950
+2026-03-14 23:14:28,440 - aiogram.event - INFO - Update id=287526273 is handled. Duration 6658 ms by bot id=7994964950
+2026-03-14 23:17:38,392 - aiogram.event - INFO - Update id=287526274 is handled. Duration 9829 ms by bot id=7994964950
+2026-03-14 23:18:09,523 - aiogram.event - INFO - Update id=287526275 is handled. Duration 5265 ms by bot id=7994964950
+2026-03-14 23:18:12,085 - aiogram.event - INFO - Update id=287526276 is handled. Duration 301 ms by bot id=7994964950
+2026-03-14 23:18:50,998 - aiogram.event - INFO - Update id=287526277 is handled. Duration 6964 ms by bot id=7994964950
+2026-03-14 23:19:47,724 - aiogram.event - INFO - Update id=287526278 is handled. Duration 3585 ms by bot id=7994964950
+2026-03-14 23:19:53,561 - aiogram.event - INFO - Update id=287526279 is handled. Duration 2854 ms by bot id=7994964950
+2026-03-14 23:20:06,668 - aiogram.event - INFO - Update id=287526280 is handled. Duration 437 ms by bot id=7994964950
+2026-03-14 23:21:28,832 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2026-03-14 23:21:28,834 - aiogram.dispatcher - INFO - Polling stopped for bot @Shifrofka_soobsheniiBot id=7994964950 - '🟢 Шифровка и расшифровка сообщений.'
+2026-03-14 23:21:28,836 - aiogram.dispatcher - INFO - Polling stopped
+2026-03-14 23:21:28,837 - __main__ - INFO - Бот остановлен, статус обновлён на offline
+2026-03-15 09:56:20,650 - __main__ - INFO - Бот запущен и готов к работе
+2026-03-15 09:56:20,651 - aiogram.dispatcher - INFO - Start polling
+2026-03-15 09:56:20,984 - __main__ - INFO - Рассылка уведомления о запуске завершена: отправлено 1, ошибок 0
+2026-03-15 09:56:28,068 - aiogram.dispatcher - INFO - Run polling for bot @Shifrofka_soobsheniiBot id=7994964950 - '🔴 Шифровка и расшифровка сообщений.'
+2026-03-15 10:01:06,527 - aiogram.event - INFO - Update id=287526281 is handled. Duration 6346 ms by bot id=7994964950
+2026-03-15 10:02:32,408 - aiogram.event - INFO - Update id=287526282 is not handled. Duration 60279 ms by bot id=7994964950
+2026-03-15 10:02:32,408 - aiogram.event - ERROR - Cause exception while process update id=287526282 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 439, in encrypt_start
+    await message.answer_photo(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 10:03:00,802 - aiogram.event - INFO - Update id=287526284 is handled. Duration 4199 ms by bot id=7994964950
+2026-03-15 10:03:40,405 - aiogram.event - INFO - Update id=287526283 is not handled. Duration 60184 ms by bot id=7994964950
+2026-03-15 10:03:40,406 - aiogram.event - ERROR - Cause exception while process update id=287526283 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 439, in encrypt_start
+    await message.answer_photo(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 10:04:37,056 - aiogram.event - INFO - Update id=287526285 is handled. Duration 8088 ms by bot id=7994964950
+2026-03-15 10:04:38,796 - aiogram.event - INFO - Update id=287526286 is handled. Duration 1738 ms by bot id=7994964950
+2026-03-15 10:05:38,392 - aiogram.event - INFO - Update id=287526287 is handled. Duration 37474 ms by bot id=7994964950
+2026-03-15 10:07:07,413 - aiogram.event - INFO - Update id=287526288 is not handled. Duration 60962 ms by bot id=7994964950
+2026-03-15 10:07:07,414 - aiogram.event - ERROR - Cause exception while process update id=287526288 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 391, in instruction
+    await message.answer_photo(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 10:08:47,975 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2026-03-15 10:08:47,976 - aiogram.dispatcher - INFO - Polling stopped for bot @Shifrofka_soobsheniiBot id=7994964950 - '🔴 Шифровка и расшифровка сообщений.'
+2026-03-15 10:08:47,978 - aiogram.dispatcher - INFO - Polling stopped
+2026-03-15 10:08:47,980 - __main__ - INFO - Бот остановлен, статус обновлён на offline
+2026-03-15 10:10:02,300 - __main__ - INFO - Бот запущен и готов к работе
+2026-03-15 10:10:02,301 - aiogram.dispatcher - INFO - Start polling
+2026-03-15 10:10:03,455 - __main__ - INFO - Рассылка уведомления о запуске завершена: отправлено 1, ошибок 0
+2026-03-15 10:10:38,129 - aiogram.dispatcher - INFO - Run polling for bot @Shifrofka_soobsheniiBot id=7994964950 - '🟢 Шифровка и расшифровка сообщений.'
+2026-03-15 10:11:49,292 - aiogram.event - INFO - Update id=287526289 is not handled. Duration 60177 ms by bot id=7994964950
+2026-03-15 10:11:49,293 - aiogram.event - ERROR - Cause exception while process update id=287526289 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/connector.py", line 1025, in _wrap_create_connection
+    return await self._loop.create_connection(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1122, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1104, in create_connection
+    sock = await self._connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1007, in _connect_sock
+    await self.sock_connect(sock, address)
+  File "/usr/lib/python3.12/asyncio/selector_events.py", line 651, in sock_connect
+    return await fut
+           ^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/selector_events.py", line 659, in _sock_connect
+    sock.connect(address)
+OSError: [Errno 101] Network is unreachable
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 581, in _request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/connector.py", line 544, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/connector.py", line 944, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/connector.py", line 1257, in _create_direct_connection
+    raise last_exc
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/connector.py", line 1226, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/connector.py", line 1033, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 439, in encrypt_start
+    await message.answer_photo(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 178, in make_request
+    raise TelegramNetworkError(method=method, message=f"{type(e).__name__}: {e}")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-03-15 10:15:06,401 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 10:15:06,402 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-15 10:15:20,750 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 7994964950)
+2026-03-15 10:15:27,711 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-15 10:15:27,711 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-15 10:15:38,873 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 7994964950)
+2026-03-15 10:18:54,400 - aiogram.event - INFO - Update id=287526290 is not handled. Duration 60763 ms by bot id=7994964950
+2026-03-15 10:18:54,400 - aiogram.event - ERROR - Cause exception while process update id=287526290 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 391, in instruction
+    await message.answer_photo(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 10:18:58,560 - aiogram.event - INFO - Update id=287526291 is handled. Duration 6013 ms by bot id=7994964950
+2026-03-15 10:19:31,536 - aiogram.event - INFO - Update id=287526293 is handled. Duration 6668 ms by bot id=7994964950
+2026-03-15 10:19:34,617 - aiogram.event - INFO - Update id=287526292 is handled. Duration 28476 ms by bot id=7994964950
+2026-03-15 10:20:46,601 - aiogram.event - INFO - Update id=287526295 is not handled. Duration 24173 ms by bot id=7994964950
+2026-03-15 10:20:46,601 - aiogram.event - ERROR - Cause exception while process update id=287526295 by bot id=7994964950
+TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 372, in back_to_menu_callback
+    await callback.answer()
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 179, in make_request
+    response = self.check_response(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+2026-03-15 10:20:53,402 - aiogram.event - INFO - Update id=287526294 is not handled. Duration 60254 ms by bot id=7994964950
+2026-03-15 10:20:53,402 - aiogram.event - ERROR - Cause exception while process update id=287526294 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 370, in back_to_menu_callback
+    await callback.message.delete()
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 10:22:16,400 - aiogram.event - INFO - Update id=287526296 is not handled. Duration 60298 ms by bot id=7994964950
+2026-03-15 10:22:16,400 - aiogram.event - ERROR - Cause exception while process update id=287526296 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 391, in instruction
+    await message.answer_photo(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 10:23:11,400 - aiogram.event - INFO - Update id=287526297 is not handled. Duration 60925 ms by bot id=7994964950
+2026-03-15 10:23:11,400 - aiogram.event - ERROR - Cause exception while process update id=287526297 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 520, in moderation_start
+    await message.answer(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 10:43:12,407 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 10:43:12,408 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-15 10:43:26,432 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 7994964950)
+2026-03-15 10:43:35,239 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-15 10:43:35,239 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-15 10:43:46,401 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 7994964950)
+2026-03-15 10:56:33,191 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-15 10:56:33,192 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-15 10:57:44,429 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 10:57:44,429 - aiogram.dispatcher - WARNING - Sleep for 1.144991 seconds and try again... (tryings = 1, bot id = 7994964950)
+2026-03-15 10:58:18,268 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2026-03-15 10:58:18,269 - aiogram.dispatcher - INFO - Polling stopped for bot @Shifrofka_soobsheniiBot id=7994964950 - '🟢 Шифровка и расшифровка сообщений.'
+2026-03-15 10:58:18,270 - aiogram.dispatcher - INFO - Polling stopped
+2026-03-15 10:58:18,271 - __main__ - INFO - Бот остановлен, статус обновлён на offline
+2026-03-16 07:19:21,179 - __main__ - INFO - Бот запущен и готов к работе
+2026-03-16 07:19:21,181 - aiogram.dispatcher - INFO - Start polling
+2026-03-16 07:19:22,332 - __main__ - INFO - Рассылка уведомления о запуске завершена: отправлено 1, ошибок 0
+2026-03-16 07:19:29,974 - aiogram.dispatcher - INFO - Run polling for bot @Shifrofka_soobsheniiBot id=7994964950 - '🔴 Шифровка и расшифровка сообщений.'
+2026-03-16 07:19:30,581 - aiogram.event - INFO - Update id=287526298 is handled. Duration 340 ms by bot id=7994964950
+2026-03-16 07:20:26,704 - aiogram.event - INFO - Update id=287526299 is handled. Duration 56463 ms by bot id=7994964950
+2026-03-16 07:20:35,486 - aiogram.event - INFO - Update id=287526300 is not handled. Duration 60499 ms by bot id=7994964950
+2026-03-16 07:20:35,486 - aiogram.event - ERROR - Cause exception while process update id=287526300 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 439, in encrypt_start
+    await message.answer_photo(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 07:21:02,526 - aiogram.event - INFO - Update id=287526302 is not handled. Duration 11225 ms by bot id=7994964950
+2026-03-16 07:21:02,526 - aiogram.event - ERROR - Cause exception while process update id=287526302 by bot id=7994964950
+TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 694, in cancel_shutdown
+    await callback.answer()
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 179, in make_request
+    response = self.check_response(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+2026-03-16 07:21:06,542 - aiogram.event - INFO - Update id=287526303 is handled. Duration 407 ms by bot id=7994964950
+2026-03-16 07:21:25,599 - aiogram.event - INFO - Update id=287526304 is not handled. Duration 15870 ms by bot id=7994964950
+2026-03-16 07:21:25,600 - aiogram.event - ERROR - Cause exception while process update id=287526304 by bot id=7994964950
+TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 372, in back_to_menu_callback
+    await callback.answer()
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 179, in make_request
+    response = self.check_response(
+               ^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+2026-03-16 07:21:42,480 - aiogram.event - INFO - Update id=287526301 is not handled. Duration 60399 ms by bot id=7994964950
+2026-03-16 07:21:42,481 - aiogram.event - ERROR - Cause exception while process update id=287526301 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 691, in cancel_shutdown
+    await callback.message.edit_text("✅ Выключение отменено.")
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 07:22:15,483 - aiogram.event - INFO - Update id=287526305 is not handled. Duration 60029 ms by bot id=7994964950
+2026-03-16 07:22:15,483 - aiogram.event - ERROR - Cause exception while process update id=287526305 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 561, in cmd_reset
+    await message.answer(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 07:24:14,530 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 07:24:14,531 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-16 07:25:26,482 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 07:25:26,483 - aiogram.dispatcher - WARNING - Sleep for 1.270075 seconds and try again... (tryings = 1, bot id = 7994964950)
+2026-03-16 07:25:45,809 - aiogram.dispatcher - INFO - Connection established (tryings = 2, bot id = 7994964950)
+2026-03-16 07:27:55,147 - aiogram.event - INFO - Update id=287526306 is handled. Duration 7269 ms by bot id=7994964950
+2026-03-16 07:28:02,281 - aiogram.event - INFO - Update id=287526307 is handled. Duration 1088 ms by bot id=7994964950
+2026-03-16 07:29:32,483 - aiogram.event - INFO - Update id=287526308 is not handled. Duration 60877 ms by bot id=7994964950
+2026-03-16 07:29:32,483 - aiogram.event - ERROR - Cause exception while process update id=287526308 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 439, in encrypt_start
+    await message.answer_photo(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 07:30:23,480 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 07:30:23,480 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-16 07:30:34,593 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 7994964950)
+2026-03-16 07:30:38,592 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-16 07:30:38,593 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-16 07:30:47,597 - aiogram.event - INFO - Update id=287526309 is handled. Duration 13001 ms by bot id=7994964950
+2026-03-16 07:30:48,212 - aiogram.event - INFO - Update id=287526310 is handled. Duration 13615 ms by bot id=7994964950
+2026-03-16 07:30:52,022 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 7994964950)
+2026-03-16 07:30:57,127 - aiogram.event - INFO - Update id=287526311 is handled. Duration 1540 ms by bot id=7994964950
+2026-03-16 07:32:01,481 - aiogram.event - INFO - Update id=287526312 is not handled. Duration 60261 ms by bot id=7994964950
+2026-03-16 07:32:01,481 - aiogram.event - ERROR - Cause exception while process update id=287526312 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 439, in encrypt_start
+    await message.answer_photo(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 07:32:57,482 - aiogram.event - INFO - Update id=287526313 is not handled. Duration 60759 ms by bot id=7994964950
+2026-03-16 07:32:57,483 - aiogram.event - ERROR - Cause exception while process update id=287526313 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 459, in process_encrypt
+    await message.answer(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 07:33:40,765 - aiogram.event - INFO - Update id=287526314 is handled. Duration 43106 ms by bot id=7994964950
+2026-03-16 07:33:48,650 - aiogram.event - INFO - Update id=287526315 is handled. Duration 1348 ms by bot id=7994964950
+2026-03-16 16:43:58,890 - aiogram.event - INFO - Update id=287526316 is not handled. Duration 60656 ms by bot id=7994964950
+2026-03-16 16:43:58,890 - aiogram.event - ERROR - Cause exception while process update id=287526316 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 507, in _request
+    with timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 520, in moderation_start
+    await message.answer(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 16:44:08,854 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 16:44:08,854 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-16 16:44:17,937 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 7994964950)
+2026-03-16 16:44:23,482 - aiogram.event - INFO - Update id=287526319 is handled. Duration 5541 ms by bot id=7994964950
+2026-03-16 16:44:31,050 - aiogram.event - INFO - Update id=287526318 is handled. Duration 13110 ms by bot id=7994964950
+2026-03-16 16:44:31,051 - aiogram.event - INFO - Update id=287526321 is handled. Duration 13107 ms by bot id=7994964950
+2026-03-16 16:45:18,847 - aiogram.event - INFO - Update id=287526317 is not handled. Duration 60907 ms by bot id=7994964950
+2026-03-16 16:45:18,848 - aiogram.event - ERROR - Cause exception while process update id=287526317 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 419, in my_profile
+    f"Дата регистрации: {user_info['reg_date']}\n"
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 16:45:18,859 - aiogram.event - INFO - Update id=287526320 is not handled. Duration 60916 ms by bot id=7994964950
+2026-03-16 16:45:18,860 - aiogram.event - ERROR - Cause exception while process update id=287526320 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 419, in my_profile
+    f"Дата регистрации: {user_info['reg_date']}\n"
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 16:46:13,835 - aiogram.event - INFO - Update id=287526322 is handled. Duration 36328 ms by bot id=7994964950
+2026-03-16 16:46:21,137 - aiogram.event - INFO - Update id=287526323 is handled. Duration 7627 ms by bot id=7994964950
+2026-03-16 16:49:06,852 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 16:49:06,852 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7994964950)
+2026-03-16 16:49:26,791 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 7994964950)
+2026-03-16 16:50:41,851 - aiogram.event - INFO - Update id=287526324 is not handled. Duration 60311 ms by bot id=7994964950
+2026-03-16 16:50:41,852 - aiogram.event - ERROR - Cause exception while process update id=287526324 by bot id=7994964950
+TelegramNetworkError: HTTP Client says - Request timeout error
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 171, in make_request
+    async with session.post(
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 1197, in __aenter__
+    self._resp = await self._coro
+                 ^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client.py", line 608, in _request
+    await resp.start(conn)
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/client_reqrep.py", line 971, in start
+    with self._timer:
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiohttp/helpers.py", line 735, in __exit__
+    raise asyncio.TimeoutError from None
+TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/main.py", line 391, in instruction
+    "👤 <b>Мой профиль:</b> информация о вас.\n\n"
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/bot.py", line 441, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/base.py", line 257, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pavel/VS codes/telegram-bot-cjpher/venv/lib/python3.12/site-packages/aiogram/client/session/aiohttp.py", line 176, in make_request
+    raise TelegramNetworkError(method=method, message="Request timeout error")
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-16 16:56:10,996 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2026-03-16 16:56:10,998 - aiogram.dispatcher - INFO - Polling stopped for bot @Shifrofka_soobsheniiBot id=7994964950 - '🔴 Шифровка и расшифровка сообщений.'
+2026-03-16 16:56:10,999 - aiogram.dispatcher - INFO - Polling stopped
+2026-03-16 16:56:11,002 - __main__ - INFO - Бот остановлен, статус обновлён на offline
+2026-03-16 16:59:06,813 - __main__ - INFO - Бот запущен и готов к работе
+2026-03-16 16:59:06,815 - aiogram.dispatcher - INFO - Start polling
+2026-03-16 16:59:07,286 - __main__ - INFO - Рассылка уведомления о запуске завершена: отправлено 1, ошибок 0
+2026-03-16 16:59:17,691 - aiogram.dispatcher - INFO - Run polling for bot @Shifrofka_soobsheniiBot id=7994964950 - '🟢 Шифровка и расшифровка сообщений.'
+2026-03-16 17:01:36,863 - __main__ - WARNING - Попытка 1/3 не удалась: HTTP Client says - Request timeout error
+2026-03-16 17:02:40,417 - aiogram.event - INFO - Update id=287526325 is handled. Duration 183796 ms by bot id=7994964950
+2026-03-16 17:03:56,556 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2026-03-16 17:03:56,558 - aiogram.dispatcher - INFO - Polling stopped for bot @Shifrofka_soobsheniiBot id=7994964950 - '🟢 Шифровка и расшифровка сообщений.'
+2026-03-16 17:03:56,559 - aiogram.dispatcher - INFO - Polling stopped
+2026-03-16 17:03:56,560 - __main__ - INFO - Бот остановлен, статус обновлён на offline
